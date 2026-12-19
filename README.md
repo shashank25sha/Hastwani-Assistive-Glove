@@ -2,7 +2,7 @@
 
 ### Gesture-to-Speech & Voice-to-Text Assistive Glove
 
-![HASTWANI Project Showcase](./hastwani-github-showcase.png)
+![HASTWANI Project Showcase](./HASTWANI%20Assistive%20Glove%20Infographic.png)
 
 **Breaking Communication Barriers Through Assistive Technology**
 
